@@ -1,0 +1,10 @@
+{
+  "run_id": "run-20261130T011806Z-dbf77273",
+  "collected_at": "2026-11-30T01:19:52.133713+00:00",
+  "registry_path": "config/source_registry.yml",
+  "output_root": "data",
+  "selected_sites": [],
+  "selected_countries": [],
+  "success_count": 2983,
+  "failure_count": 4
+}
