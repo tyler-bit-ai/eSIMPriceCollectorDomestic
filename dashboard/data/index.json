@@ -1,7 +1,16 @@
 {
-  "latest_run_id": "run-20261207T011035Z-025068e3",
-  "generated_at": "2026-12-07T01:13:03.069118+00:00",
+  "latest_run_id": "run-20261214T083500Z-61dd05f3",
+  "generated_at": "2026-12-14T08:36:13.221214+00:00",
   "snapshots": [
+    {
+      "run_id": "run-20261214T083500Z-61dd05f3",
+      "collected_at": "2026-12-14T08:36:13.221214+00:00",
+      "label": "2026-12-14 08:36 UTC · run-20261214T083500Z-61dd05f3",
+      "history_date": "2026-12-14",
+      "relative_path": "snapshots/run-20261214T083500Z-61dd05f3.json",
+      "selected_sites": [],
+      "selected_countries": []
+    },
     {
       "run_id": "run-20261207T011035Z-025068e3",
       "collected_at": "2026-12-07T01:13:03.069118+00:00",
